@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 450">
+<clipPath id="arch"><path d="M0 450V250a250 250 0 0 1 500 0v200"/></clipPath>
+<g clip-path="url(#arch)">
+<path fill="#ffedcf" d="M0 0h500v450H0z"/>
+<circle cx="190" cy="137" r="70" fill="#ff9028"/>
+<path fill="none" stroke="#095952" stroke-width="3" d="M310 162q12-4 19 9 5-13 19-12m5-28q12-4 19 9 5-13 19-12"/>
+<path fill="#86cbb5" d="M0 240Q60 205 150 245T500 300V450H0"/>
+<path fill="#71c4ae" d="M0 320C190 330 380 125 500 215V450H0"/>
+<path fill="#45a890" d="M200 405Q410 255 500 260V450H200"/>
+<path fill="#309886" d="M0 315C140 260 220 400 500 370V450H0"/>
+<path fill="#117358" d="M240 380q0-25 17-29 2-25 25-16 15-48 63 3l72 28q10-42 35-27 15-23 30 5 17 1 14 42"/>
+<path fill="#ffeccc" d="M324 370v-47l28-27 81 29v45"/>
+<path fill="#fffaf0" d="M324 370v-47l28-27 30 29v45"/>
+<path fill="#d75232" d="M317 326l34-34h53l33 34h-56l-29-27-29 27"/>
+<path fill="#fff3d9" d="M392 292v-12h12v23z"/>
+<path fill="#126e64" d="M338 335h10v14h-10zm21 0h10v14h-10z"/>
+<path fill="#42ab8d" d="M90 420Q330 325 500 379v71H90"/>
+<path fill="#096457" d="M0 405C105 334 230 405 410 450H0"/>
+</g></svg>

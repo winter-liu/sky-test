@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晴空小站 · 访问测试</title>
+<style>
+body{width:min(90%,1080px);margin:auto;background:#fdf9f1;color:#082f30;font:clamp(14px,2vw,24px)/1.5 system-ui,sans-serif}
+header,main,dl{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #97aca2;padding:1em 0}
+header,footer,dt,p{color:#526858}
+b{font-size:1.45em;color:#082f30;display:flex;align-items:center;gap:.4em}
+span:before{content:"";display:inline-block;width:.72em;height:.72em;border-radius:50%;background:#1ba636;margin-right:.6em}
+main{padding:1.4em 0 1.7em}
+h1{font-size:min(8.1vw,98px);margin:0;letter-spacing:-.06em;line-height:1.25}
+p{font-size:1.42em;margin:.6em 0 1.1em}
+a{display:inline-block;background:#088779;color:white;text-decoration:none;font-weight:bold;padding:.58em 1.85em;border-radius:.55em;font-size:1.25em}
+a:hover{background:#075e57}
+img{width:46%;aspect-ratio:10/9}
+dl,dd{margin:0;text-align:center}
+dl div{width:33.33%}dd{font-size:2em;font-weight:800}
+footer{text-align:center;padding:1em;font-size:.9em}
+@media(max-width:700px){main{flex-direction:column;text-align:center;gap:1.6em}img{width:min(74%,310px)}h1{font-size:13vw;text-indent:.7em}dd{font-size:1.45em}p{font-size:1.25em}}
+</style>
+<header><b><svg width="1.55em" height="1.55em" viewBox="-22 -22 44 44" fill="#ff8824"><circle r="11"/><path stroke="#ff8824" stroke-width="4" stroke-linecap="round" d="M0 15v5M0-15v-5M15 0h5M-15 0h-5M11 11l3 3M-11-11l-3-3M11-11l3-3M-11 11l-3 3"/></svg>晴空小站</b><span>访问测试</span></header>
+<main><section><h1>你好，世界！</h1><p>欢迎来到这个小小的测试站。</p><a href="index.html">重新检测</a></section>
+<img src="hill.svg" alt="晴空下的山丘与红顶小屋"></main>
+<dl aria-live="polite"><div><dt>页面加载</dt><dd id="time">—</dd></div><div><dt>插图加载</dt><dd id="picture">—</dd></div><div><dt>脚本运行</dt><dd id="scriptState">未运行</dd></div></dl>
+<footer>示例站点 · 无个人信息</footer>
+<script>
+document.querySelector('#scriptState').textContent='正常';
+window.addEventListener('load',()=>{
+ document.querySelector('#time').textContent=Math.round(performance.now())+' ms';
+ document.querySelector('#picture').textContent=document.images[0].naturalWidth?'正常':'失败';
+});
+document.querySelector('a').onclick=e=>{e.preventDefault();location.reload()};
+</script></html>
