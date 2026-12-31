@@ -18,7 +18,19 @@ img{width:46%;aspect-ratio:10/9}
 dl,dd{margin:0;text-align:center}
 dl div{width:33.33%}dd{font-size:2em;font-weight:800}
 footer{text-align:center;padding:1em;font-size:.9em}
-@media(max-width:700px){main{flex-direction:column;text-align:center;gap:1.6em}img{width:min(74%,310px)}h1{font-size:13vw;text-indent:.7em}dd{font-size:1.45em}p{font-size:1.25em}}
+@media(max-width:700px){
+  body{display:flex;flex-direction:column;min-height:min(100svh,940px);font-size:clamp(15px,4.1vw,17px)}
+  header{padding:1.1em 0}
+  main{flex:1;flex-direction:column;justify-content:space-evenly;text-align:center;gap:clamp(20px,3.4svh,34px);padding:clamp(20px,3.6svh,36px) 0}
+  h1{font-size:min(13.8vw,68px);text-indent:.7em}
+  p{font-size:1.15em;margin:.8em 0 1.35em}
+  a{font-size:1.18em;padding:.65em 2.25em}
+  img{width:min(86%,36svh,350px)}
+  dl{padding:1.25em 0;align-items:flex-start}
+  dd{font-size:clamp(21px,6.2vw,27px);margin-top:.2em;line-height:1.3}
+  #time{font-size:clamp(18px,5.4vw,25px);line-height:1.5;overflow-wrap:anywhere}
+  footer{padding:1.35em 0}
+}
 </style>
 <header><b><svg width="1.55em" height="1.55em" viewBox="-22 -22 44 44" fill="#ff8824"><circle r="11"/><path stroke="#ff8824" stroke-width="4" stroke-linecap="round" d="M0 15v5M0-15v-5M15 0h5M-15 0h-5M11 11l3 3M-11-11l-3-3M11-11l3-3M-11 11l-3 3"/></svg>晴空小站</b><span>访问测试</span></header>
 <main><section><h1>你好，世界！</h1><p>欢迎来到这个小小的测试站。</p><a href="index.html">重新检测</a></section>
